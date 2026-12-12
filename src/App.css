@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap");
+#root {
+  max-width: 1280px;
+  min-height: 100vh !important;
+  margin: 0 auto;
+  padding: 2rem;
+  padding-bottom: 0;
+  text-align: center;
+}
+html,
+body {
+  height: 100%;
+}
+main {
+  flex: 1;
+}
+body {
+  background-image: url("./assets/Background opacity edited.png");
+  background-repeat: repeat;
+  background-size: 60%;
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.backButton {
+  padding: "8px 16px";
+  background-color: #780313;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 0.8rem 1rem;
+  position: fixed !important;
+  right: 2rem !important;
+  top: 2rem !important;
+}
+.backButton:hover {
+  background: none;
+  border: #780313 1px solid;
+  color: #780313;
+}
+.logo {
+  width: 20%;
+}
+@media (min-width: 320px) and (max-width: 768px) {
+  .logo {
+    width: 80% !important;
+  }
+}

@@ -1,0 +1,30 @@
+.headerOfAbout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4rem;
+}
+.cardOfAbout {
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  background: rgba(255, 255, 255, 0.3);
+  background-size: "cover";
+  background-position: "center";
+  backdrop-filter: blur(1px);
+  cursor: pointer;
+}
+.cardOfAbout:hover {
+  scale: 1.06;
+  transition: 1s;
+}
+.cards {
+  display: flex;
+  justify-content: space-around;
+}
+@media (min-width: 320px) and (max-width: 768px) {
+  .logo {
+    width: 70% !important;
+  }
+}

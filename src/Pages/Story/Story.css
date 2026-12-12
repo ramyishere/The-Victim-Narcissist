@@ -1,0 +1,48 @@
+.title {
+  color: #780313;
+}
+.storyContainer {
+  font-weight: 500;
+  font-size: 1.2rem;
+  background: rgba(255, 255, 255, 0.3);
+  background-size: "cover";
+  background-position: "center";
+  backdrop-filter: blur(3px);
+  cursor: text;
+  padding: 3rem 5rem;
+  border-radius: 2rem;
+  text-align: right;
+  line-height: 2.5rem;
+  width: 90% !important;
+}
+.importantText {
+  color: #780313;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+@media (max-width: 768px) {
+  .storyContainer {
+    font-weight: 500;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.3);
+    background-size: "cover";
+    background-position: "center";
+    backdrop-filter: blur(3px);
+    cursor: text;
+    border-radius: 2rem;
+    text-align: right;
+    line-height: 2rem;
+    width: 100% !important;
+    padding: 1rem;
+  }
+  .importantText {
+    color: #780313;
+    font-weight: 500;
+    font-size: 1.1rem;
+  }
+}
+@media (min-width: 320px) and (max-width: 768px) {
+  .logo {
+    width: 70% !important;
+  }
+}
